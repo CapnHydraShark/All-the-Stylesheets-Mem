@@ -497,3 +497,362 @@ content: var(--mem-quote-four)
 .charTitle:before {
 content: var(--char-title);
 }
+
+.memMainBackground {
+background-color: var(--mem-main-background);
+border-radius: 25px;
+padding: 25px;
+margin: 0 -16px;
+font-family: "Goudy Bookletter 1911", serif;
+text-align: center;
+}
+
+h1 {
+color: var(--mem-main-color);
+font-family: "Cinzel Decorative", serif;
+font-size: clamp(1rem, 3cqi, 3rem);
+font-variant: small-caps;
+margin: 10px 0 0 0;
+line-height: 0.5;
+border: none;
+}
+
+h2 {
+color: var(--mem-gray-color);
+font-size: clamp(0.6rem, 3cqi, 1.4rem);
+margin-top: 0;
+line-height: 0.5;
+font-family: "Cormorant Garamond", serif;
+}
+
+hr {
+border-color: crimson;
+margin: 15px 0 5px 0;
+}
+
+.memLabel {
+color: var(--mem-gray-color);
+font-weight: bold;
+white-space: nowrap;
+font-variant: small-caps;
+}
+
+.cofdTopInfoBox {
+display: flex;
+gap: 10px;
+width: 100%;
+justify-content: space-between;
+white-space: nowrap;
+flex-wrap: wrap;
+}
+
+.cofdTopInfoBox>div {
+display: flex;
+width: calc(25% - 10px);
+gap: 5px;
+}
+
+.cofdTopInfoBox>div:first-child {
+width: 100%;
+}
+
+.memInfoBox {
+border: solid var(--mem-border-color);
+border-width: 0 0 1px 0;
+width: 100%;
+text-align: left;
+}
+
+.cofdBeats {
+display: flex;
+gap: 5px;
+}
+
+hr:nth-child(2) {
+margin-top: 0px;
+margin-bottom: 12px;
+}
+
+.memDots {
+display: flex;
+width: 100%;
+gap: 5px;
+justify-content: center;
+}
+
+.memDot {
+width: 15px;
+height: 15px;
+border: 1px solid var(--mem-border-color);
+border-radius: 15px;
+}
+
+.dotFill {
+background-color: var(--mem-main-color);
+border-color: var(--mem-main-color);
+width: 15px;
+height: 15px;
+border-radius: 15px;
+position: relative;
+right: 1px;
+bottom: 1px;
+}
+
+.cofdAttributes .gridTable {
+display: grid;
+grid-template-columns: 100px repeat(3, minmax(230px, 1fr));
+width: 100%;
+gap: 20px;
+align-items: center;
+}
+
+.cofdAttributes .gridTable>div {
+display: grid;
+grid-template-columns: 1fr;
+gap: 12px;
+padding: 15px;
+}
+
+.cofdAttributes .gridTable>div>div {
+display: grid;
+grid-template-columns: 1fr auto;
+align-items: center;
+width: 100%;
+gap: 15px;
+}
+
+.cofdAttributes .gridTable>div:first-child {
+text-align: right;
+font-weight: bold;
+}
+
+.cofdAttributes .gridTable>div>div :first-child {
+text-align: left;
+}
+
+.cofdAttributes .gridTable>div:not(:first-child) {
+background: var(--mem-main-background);
+border-radius: 15px;
+}
+
+.memBoxes {
+display: flex;
+gap: 5px;
+margin-top: 5px;
+justify-content: center;
+}
+
+.memBox {
+width: 15px;
+height: 15px;
+border: 1px solid var(--mem-border-color);
+display: grid;
+}
+
+.memBox>div {
+width: 100%;
+height: 100%;
+grid-area: 1 / 1 / 2 / 2;
+}
+
+.bashing {
+background: linear-gradient(-45deg, transparent 45%, yellow 45%, yellow 55%, transparent 55%);
+z-index: 1;
+}
+
+.lethal {
+background: linear-gradient(45deg, transparent 45%, orange 45%, orange 55%, transparent 55%), linear-gradient(-45deg, transparent 45%, orange 45%, orange 55%, transparent 55%);
+z-index: 2;
+}
+
+.aggravated {
+background: linear-gradient(90deg, transparent 45%, red 45%, red 55%, transparent 55%), linear-gradient(45deg, transparent 45%, red 45%, red 55%, transparent 55%), linear-gradient(-45deg, transparent 45%, red 45%, red 55%, transparent 55%);
+z-index: 3;
+}
+
+.boxFill {
+width: 100%;
+background: var(--mem-main-color);
+}
+
+.cofdMiddleBox h2 {
+margin-top: 15px;
+color: var(--mem-main-color);
+font-variant: small-caps;
+}
+
+.cofdSkillsSection h3 {
+margin-top: -5px;
+margin-bottom: -10px;
+font-size: 15px;
+color: var(--mem-gray-color);
+}
+
+.cofdSkillsSection {
+margin-top: 15px;
+}
+
+.cofdSkillsSection.gridTable {
+display: grid;
+grid-template-columns: repeat(3, minmax(230px, 1fr));
+gap: 20px;
+width: 100%;
+}
+
+.cofdSkillsSection>div {
+background: var(--mem-main-background);
+border-radius: 15px;
+padding: 0 10px 10px 10px;
+}
+
+.cofdSkillsSection.gridTable :nth-child(n + 4) {
+display: grid;
+grid-template-columns: auto 1fr auto;
+text-align: left;
+}
+
+.cofdSkillsSection .memDots {
+margin-top: 4px;
+}
+
+.specialty {
+border: solid var(--mem-border-color);
+border-width: 0 0 1px 0;
+white-space: nowrap;
+overflow: scroll;
+scrollbar-width: none;
+padding-left: 5px;
+}
+
+.cofdHPnOtherStats {
+display: flex;
+width: 100%;
+gap: 10px;
+margin-top: 15px;
+}
+
+.cofdOtherStats {
+width: 45%;
+margin-bottom: 15px
+}
+
+.cofdCharImage {
+width: calc(55% - 10px);
+border: 1px solid var(--mem-border-color);
+border-radius: 15px;
+}
+
+@media (max-width: 1023px) {
+.cofdAttributes .gridTable,
+.cofdSkillsSection.gridTable {
+grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.cofdAttributes .gridTable>div:first-child {
+display: none;
+}
+
+.cofdAttributes .gridTable> :last-child,
+.cofdSkillsSection.gridTable> :last-child {
+grid-column: 1 / -1;
+justify-self: center;
+width: 100%;
+max-width: 260px;
+}
+
+.meritDisplay {
+min-width: calc(50% - 10px);
+}
+}
+
+@media (max-width: 670px) {
+.cofdAttributes .gridTable> :last-child,
+.cofdSkillsSection.gridTable> :last-child {
+grid-column: 1;
+width: 100%;
+max-width: 550px;
+}
+
+.cofdHPnOtherStats {
+flex-wrap: wrap;
+}
+
+.cofdOtherStats {
+width: 100%;
+}
+
+.cofdCharImage {
+width: 100%;
+height: 50vw;
+}
+
+.meritDisplay {
+min-width: 100%;
+}
+}
+
+.cofdMerits {
+margin-top: 15px;
+display: flex;
+justify-content: space-between;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.meritDisplay {
+display: flex;
+gap: 5px;
+flex-wrap: wrap;
+justify-content: space-between;
+padding: 5px 10px 10px 10px;
+border: 1px solid var(--mem-border-color);
+border-radius: 15px;
+background: var(--mem-main-background);
+margin: auto;
+width: calc(33.33% - 10px);
+}
+
+.cofdBook {
+position: relative;
+top: 13px;
+font-family: serif;
+color: gray;
+}
+
+.cofdDesc {
+border: 1px solid var(--mem-border-color);
+border-radius: 15px;
+padding: 10px;
+overflow: scroll;
+max-height: 100px;
+width: 100%;
+margin-top: 5px;
+background: rgba(0, 0, 0, 0.2);
+text-align: left;
+}
+
+.cofdWeaponAndEquipment {
+width: 100%;
+}
+
+table {
+display: table;
+border-radius: 15px;
+overflow: hidden;
+}
+
+th {
+background: var(--mem-main-background);
+}
+
+th, td {
+border: 1px solid var(--mem-border-color);
+}
+
+tr:nth-child(even) {
+background-color: rgba(0, 0, 0, 0.5);
+}
+
+tr:not(:first-child):nth-child(odd) {
+background-color: rgba(0, 0, 0, 0.2);
+}
