@@ -1,0 +1,499 @@
+:host, :root {
+--mem-main-color: var(--carrion-color-red);
+--mem-text-color: #ffc9c9;
+--mem-text-hover: #a88383;
+--mem-border-color: #5e3333;
+--mem-gray-color: #8f6161;
+--mem-main-background: rgba(255, 68, 68, 0.2);
+--mem-hover-background: rgba(255, 68, 68, 0.1);
+--mem-tabs-background: var(--mem-main-background);
+--rc-main-background: var(--mem-main-background);
+--rc-other-box-backgrounds: rgba(0, 0, 0, 0.2);
+--rc-borders: var(--mem-border-color);
+--mem-blockquote-background: rgba(255, 68, 68, 0.1);
+
+--char-name: "Cypher";
+--char-series: "Chronicles of Darkness & World of Darkness";
+--char-title: "Abandon <span style='color: red; font-weight: bold;'>Death</span> as Your Obsession";
+
+--mem-quote-icon: "†";
+--mem-quote-icon-weight: bold;
+--mem-quote-icon-size: 25px;
+--mem-quote-icon-margin: 5px;
+--mem-quote-line-through: line-through;
+
+--mem-quote-one: "asleep beneath the surface";
+--mem-quote-two: "crawl backwards out of heaven";
+--mem-quote-three: "what waits for us in the dark";
+--mem-quote-four: "manifest in the kill";
+
+--cofd-concept: "Nomadic Hacker with no true identity";
+--cofd-virtue: "Social Chameleon";
+--cofd-vice: "Conspirator";
+--cofd-faction: "Mekhet";
+--cofd-group-name: "Ravnos";
+--cofd-size: 5;
+--cofd-armor: 0;
+--cofd-beats: 0;
+--cofd-experiences: 0;
+
+--cofd-intelligence: 3;
+--cofd-wits: 3;
+--cofd-resolve: 3;
+
+--cofd-strength: 2;
+--cofd-dexterity: 3;
+--cofd-stamina: 2;
+
+--cofd-presence: 1;
+--cofd-manipulation: 2;
+--cofd-composure: 3;
+
+--cofd-academics: 2;
+--cofd-computer: 3;
+--cofd-crafts: 0;
+--cofd-investigation: 1;
+--cofd-medicine: 0;
+--cofd-occult: 1;
+--cofd-politics: 0;
+--cofd-science: 1;
+
+--cofd-academics-specialty: ;
+--cofd-computer-specialty: "Hacking";
+--cofd-crafts-specialty:;
+--cofd-investigation-specialty:;
+--cofd-medicine-specialty:;
+--cofd-occult-specialty: ;
+--cofd-politics-specialty:;
+--cofd-science-specialty:;
+
+--cofd-athletics: 2;
+--cofd-brawl: 1;
+--cofd-drive: 0;
+--cofd-firearms: 1;
+--cofd-larceny: 1;
+--cofd-stealth: 1;
+--cofd-survival: 0;
+--cofd-weaponry: 0;
+
+--cofd-athletics-specialty: "Parkour";
+--cofd-brawl-specialty:;
+--cofd-drive-specialty:;
+--cofd-firearms-specialty:;
+--cofd-larceny-specialty:;
+--cofd-stealth-specialty:;
+--cofd-survival-specialty:;
+--cofd-weaponry-specialty:;
+
+--cofd-animal-ken: 0;
+--cofd-empathy: 0;
+--cofd-expression: 1;
+--cofd-intimidation: 1;
+--cofd-persuasion: 1;
+--cofd-socialize: 2;
+--cofd-streetwise: 2;
+--cofd-subterfuge: 1;
+
+--cofd-animal-ken-specialty:;
+--cofd-empathy-specialty:;
+--cofd-expression-specialty:;
+--cofd-intimidation-specialty:;
+--cofd-persuasion-specialty:;
+--cofd-socialize-specialty:;
+--cofd-streetwise-specialty: "Hidden Places";
+--cofd-subterfuge-specialty:;
+
+--cofd-bashing: 0;
+--cofd-lethal: 0;
+--cofd-aggravated: 0;
+
+--cofd-willpower: 6;
+
+--cofd-integrity: 7;
+--cofd-touchstone-vi: "Sister's Family Line";
+
+--cofd-vitae: 10;
+--cofd-blood-potency: 2;
+
+--cofd-health: var(--cofd-stamina) + var(--cofd-size);
+--cofd-willpower-total: var(--cofd-resolve) + var(--cofd-composure);
+--cofd-speed: calc(var(--cofd-strength) + var(--cofd-dexterity) + 5);
+--cofd-defense: calc(min(var(--cofd-dexterity), var(--cofd-wits)) + var(--cofd-athletics));
+--cofd-initiative-mod: calc(var(--cofd-dexterity) + var(--cofd-composure));
+}
+
+.cofdIntegrity .li:nth-child(6):before {
+content: var(--cofd-touchstone-vi);
+}
+
+.cofdConcept .memInfoBox:before {
+content: var(--cofd-concept);
+}
+
+.cofdVirtue .memInfoBox:before {
+content: var(--cofd-virtue);
+}
+
+.cofdVice .memInfoBox:before {
+content: var(--cofd-vice);
+}
+
+.cofdFaction .memInfoBox:before {
+content: var(--cofd-faction);
+}
+
+.cofdGroup .memInfoBox:before {
+content: var(--cofd-group-name);
+}
+
+.cofdSize .memInfoBox:before {
+counter-reset: size var(--cofd-size);
+content: counter(size);
+}
+
+.cofdSpeed .memInfoBox:before {
+counter-reset: speed var(--cofd-speed);
+content: counter(speed);
+}
+
+.cofdDefense .memInfoBox:before {
+counter-reset: defense var(--cofd-defense);
+content: counter(defense);
+}
+
+.cofdArmor .memInfoBox:before {
+counter-reset: armor var(--cofd-armor);
+content: counter(armor);
+}
+
+.cofdInitMod .memInfoBox:before {
+counter-reset: initmod var(--cofd-initiative-mod);
+content: counter(initmod);
+}
+
+.cofdExp .memInfoBox:before {
+counter-reset: experience var(--cofd-experiences);
+content: counter(experience);
+}
+
+.cofdSize .memInfoBox, .cofdSpeed .memInfoBox, .cofdDefense .memInfoBox, .cofdArmor .memInfoBox, .cofdInitMod .memInfoBox, .cofdExp .memInfoBox {
+font-family: serif;
+}
+
+.cofdInt .memDots>div {
+--is-active: clamp(0, var(--cofd-intelligence) - var(--cofd-int) + 1, 1);
+}
+
+.cofdWits .memDots>div {
+--is-active: clamp(0, var(--cofd-wits) - var(--cofd-wits-dot) + 1, 1);
+}
+
+.cofdRes .memDots>div {
+--is-active: clamp(0, var(--cofd-resolve) - var(--cofd-res) + 1, 1);
+}
+
+.cofdStr .memDots>div {
+--is-active: clamp(0, var(--cofd-strength) - var(--cofd-str) + 1, 1);
+}
+
+.cofdDex .memDots>div {
+--is-active: clamp(0, var(--cofd-dexterity) - var(--cofd-dex) + 1, 1);
+}
+
+.cofdStam .memDots>div {
+--is-active: clamp(0, var(--cofd-stamina) - var(--cofd-sta) + 1, 1);
+}
+
+.cofdPres .memDots>div {
+--is-active: clamp(0, var(--cofd-presence) - var(--cofd-pres) + 1, 1);
+}
+
+.cofdMani .memDots>div {
+--is-active: clamp(0, var(--cofd-manipulation) - var(--cofd-mani) + 1, 1);
+}
+
+.cofdComp .memDots>div {
+--is-active: clamp(0, var(--cofd-composure) - var(--cofd-comp) + 1, 1);
+}
+
+.cofdHealth .memDots>div {
+--is-active: clamp(0, var(--cofd-health) - var(--cofd-health-dot) + 1, 1);
+}
+
+.cofdWillpower .memDots>div {
+--is-active: clamp(0, var(--cofd-willpower-total) - var(--cofd-willpower-dot) + 1, 1);
+}
+
+.cofdWillpower .memBoxes>div {
+--is-active: clamp(0, var(--cofd-willpower) - var(--cofd-willpower-box) + 1, 1);
+}
+
+.cofdIntegrity .memDots>div {
+--is-active: clamp(0, var(--cofd-integrity) - var(--cofd-integrity-dot) + 1, 1);
+}
+
+.cofdAcademics .memDots>div {
+--is-active: clamp(0, var(--cofd-academics) - var(--dots) + 1, 1);
+}
+
+.cofdComputer .memDots>div {
+--is-active: clamp(0, var(--cofd-computer) - var(--dots) + 1, 1);
+}
+
+.cofdCrafts .memDots>div {
+--is-active: clamp(0, var(--cofd-crafts) - var(--dots) + 1, 1);
+}
+
+.cofdInvestigation .memDots>div {
+--is-active: clamp(0, var(--cofd-investigation) - var(--dots) + 1, 1);
+}
+
+.cofdMedicine .memDots>div {
+--is-active: clamp(0, var(--cofd-medicine) - var(--dots) + 1, 1);
+}
+
+.cofdOccult .memDots>div {
+--is-active: clamp(0, var(--cofd-occult) - var(--dots) + 1, 1);
+}
+
+.cofdPolitics .memDots>div {
+--is-active: clamp(0, var(--cofd-politics) - var(--dots) + 1, 1);
+}
+
+.cofdScience .memDots>div {
+--is-active: clamp(0, var(--cofd-science) - var(--dots) + 1, 1);
+}
+
+.cofdAthletics .memDots>div {
+--is-active: clamp(0, var(--cofd-athletics) - var(--dots) + 1, 1);
+}
+
+.cofdBrawl .memDots>div {
+--is-active: clamp(0, var(--cofd-brawl) - var(--dots) + 1, 1);
+}
+
+.cofdDrive .memDots>div {
+--is-active: clamp(0, var(--cofd-drive) - var(--dots) + 1, 1);
+}
+
+.cofdFirearms .memDots>div {
+--is-active: clamp(0, var(--cofd-firearms) - var(--dots) + 1, 1);
+}
+
+.cofdLarceny .memDots>div {
+--is-active: clamp(0, var(--cofd-larceny) - var(--dots) + 1, 1);
+}
+
+.cofdStealth .memDots>div {
+--is-active: clamp(0, var(--cofd-stealth) - var(--dots) + 1, 1);
+}
+
+.cofdSurvival .memDots>div {
+--is-active: clamp(0, var(--cofd-survival) - var(--dots) + 1, 1);
+}
+
+.cofdWeaponry .memDots>div {
+--is-active: clamp(0, var(--cofd-weaponry) - var(--dots) + 1, 1);
+}
+
+.cofdAnimalKen .memDots>div {
+--is-active: clamp(0, var(--cofd-animal-ken) - var(--dots) + 1, 1);
+}
+
+.cofdEmpathy .memDots>div {
+--is-active: clamp(0, var(--cofd-empathy) - var(--dots) + 1, 1);
+}
+
+.cofdExpression .memDots>div {
+--is-active: clamp(0, var(--cofd-expression) - var(--dots) + 1, 1);
+}
+
+.cofdIntimidation .memDots>div {
+--is-active: clamp(0, var(--cofd-intimidation) - var(--dots) + 1, 1);
+}
+
+.cofdPersuasion .memDots>div {
+--is-active: clamp(0, var(--cofd-persuasion) - var(--dots) + 1, 1);
+}
+
+.cofdSocialize .memDots>div {
+--is-active: clamp(0, var(--cofd-socialize) - var(--dots) + 1, 1);
+}
+
+.cofdStreetwise .memDots>div {
+--is-active: clamp(0, var(--cofd-streetwise) - var(--dots) + 1, 1);
+}
+
+.cofdSubterfuge .memDots>div {
+--is-active: clamp(0, var(--cofd-subterfuge) - var(--dots) + 1, 1);
+}
+
+.cofdBeats .memBoxes>div {
+--is-active: clamp(0, var(--cofd-beats) - var(--beats) + 1, 1);
+}
+
+.cofdBloodPotency .memDots>div {
+--is-active: clamp(0, var(--cofd-blood-potency) - var(--dots) + 1, 1);
+}
+
+.cofdVitae .memBoxes>div {
+--is-active: clamp(0, var(--cofd-vitae) - var(--boxes) + 1, 1);
+}
+
+.cofdInt .memDots>div .dotFill, .cofdWits .memDots>div .dotFill, .cofdRes .memDots>div .dotFill, .cofdStr .memDots>div .dotFill, .cofdDex .memDots>div .dotFill, .cofdStam .memDots>div .dotFill, .cofdPres .memDots>div .dotFill, .cofdMani .memDots>div .dotFill, .cofdComp .memDots>div .dotFill, .cofdHealth .memDots>div .dotFill, .cofdWillpower .memDots>div .dotFill, .cofdWillpower .memBoxes>div .boxFill, .cofdIntegrity .memDots>div .dotFill, .cofdAcademics .memDots>div .dotFill, .cofdComputer .memDots>div .dotFill, .cofdCrafts .memDots>div .dotFill, .cofdInvestigation .memDots>div .dotFill, .cofdMedicine .memDots>div .dotFill, .cofdOccult .memDots>div .dotFill, .cofdPolitics .memDots>div .dotFill, .cofdScience .memDots>div .dotFill, .cofdAthletics .memDots>div .dotFill, .cofdBrawl .memDots>div .dotFill, .cofdDrive .memDots>div .dotFill, .cofdFirearms .memDots>div .dotFill, .cofdLarceny .memDots>div .dotFill, .cofdStealth .memDots>div .dotFill, .cofdSurvival .memDots>div .dotFill, .cofdWeaponry .memDots>div .dotFill, .cofdAnimalKen .memDots>div .dotFill, .cofdEmpathy .memDots>div .dotFill, .cofdExpression .memDots>div .dotFill, .cofdIntimidation .memDots>div .dotFill, .cofdPersuasion .memDots>div .dotFill, .cofdSocialize .memDots>div .dotFill, .cofdStreetwise .memDots>div .dotFill, .cofdSubterfuge .memDots>div .dotFill, .cofdBeats .memBoxes>div .boxFill, .cofdBloodPotency .memDots>div .dotFill, .cofdVitae .memBoxes>div .boxFill {
+opacity: var(--is-active);
+}
+
+.cofdHealth .memBoxes>div {
+--is-bashing: clamp(0, var(--cofd-bashing) - var(--cofd-damage-box) + 1, 1)
+}
+
+.cofdHealth .memBoxes>div {
+--is-lethal: clamp(0, var(--cofd-lethal) - var(--cofd-damage-box) + 1, 1);
+}
+
+.cofdHealth .memBoxes>div {
+--is-aggravated: clamp(0, var(--cofd-aggravated) - var(--cofd-damage-box) + 1, 1);
+}
+
+.cofdHealth .memBoxes>div .bashing {
+opacity: var(--is-bashing);
+}
+
+.cofdHealth .memBoxes>div .lethal {
+opacity: var(--is-lethal);
+}
+
+.cofdHealth .memBoxes>div .aggravated {
+opacity: var(--is-aggravated);
+}
+
+.cofdAcademics .specialty:before {
+content: var(--cofd-academics-specialty);
+}
+
+.cofdComputer .specialty:before {
+content: var(--cofd-computer-specialty);
+}
+
+.cofdCrafts .specialty:before {
+content: var(--cofd-crafts-specialty);
+}
+
+.cofdInvestigation .specialty:before {
+content: var(--cofd-investigation-specialty);
+}
+
+.cofdMedicine .specialty:before {
+content: var(--cofd-medicine-specialty);
+}
+
+.cofdOccult .specialty:before {
+content: var(--cofd-occult-specialty);
+}
+
+.cofdPolitics .specialty:before {
+content: var(--cofd-politics-specialty);
+}
+
+.cofdScience .specialty:before {
+content: var(--cofd-science-specialty);
+}
+
+.cofdAthletics .specialty:before {
+content: var(--cofd-athletics-specialty);
+}
+
+.cofdBrawl .specialty:before {
+content: var(--cofd-brawl-specialty);
+}
+
+.cofdDrive .specialty:before {
+content: var(--cofd-drive-specialty);
+}
+
+.cofdFirearms .specialty:before {
+content: var(--cofd-firearms-specialty);
+}
+
+.cofdLarceny .specialty:before {
+content: var(--cofd-larceny-specialty);
+}
+
+.cofdStealth .specialty:before {
+content: var(--cofd-stealth-specialty);
+}
+
+.cofdSurvival .specialty:before {
+content: var(--cofd-survival-specialty);
+}
+
+.cofdAnimalKen .specialty:before {
+content: var(--cofd-animal-ken-specialty);
+}
+
+.cofdEmpathy .specialty:before {
+content: var(--cofd-empathy-specialty);
+}
+
+.cofdExpression .specialty:before {
+content: var(--cofd-expression-specialty);
+}
+
+.cofdIntimidation .specialty:before {
+content: var(--cofd-intimidation-specialty);
+}
+
+.cofdPersuasion .specialty:before {
+content: var(--cofd-persuasion-specialty);
+}
+
+.cofdSocialize .specialty:before {
+content: var(--cofd-socialize-specialty);
+}
+
+.cofdStreetwise .specialty:before {
+content: var(--cofd-streetwise-specialty);
+}
+
+.cofdSubterfuge .specialty:before {
+content: var(--cofd-subterfuge-specialty);
+}
+
+.charName:before {
+content: var(--char-name);
+}
+
+.charSeries:after {
+content: var(--char-series);
+}
+
+.quoteOne:before, .quoteThree:before {
+content: var(--mem-quote-icon);
+margin-right: var(--mem-quote-icon-margin);
+}
+
+.quoteTwo:after, .quoteFour:after {
+content: var(--mem-quote-icon);
+margin-left: var(--mem-quote-icon-margin);
+}
+
+.quoteOne:after {
+content: var(--mem-quote-one);
+}
+
+.quoteTwo span:before {
+content: var(--mem-quote-two);
+}
+
+.quoteThree span:after {
+content: var(--mem-quote-three);
+}
+
+.quoteFour:before {
+content: var(--mem-quote-four)
+}
+
+.charTitle:before {
+content: var(--char-title);
+}
